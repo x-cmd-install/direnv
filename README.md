@@ -31,8 +31,8 @@ Overall score: **3.8 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 6/13 approved changesets -- score normalized to 4
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,566 · **Forks**: 890 · **Open issues**: 814 · **Contributors**: 279
+- **Stars**: 15,565 · **Forks**: 892 · **Open issues**: 814 · **Contributors**: 279
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 48 · **Closed issues**: 511 · **Open issues**: 303 · **Commits**: 1486
+- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 49 · **Closed issues**: 511 · **Open issues**: 303 · **Commits**: 1486
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 2 | 14 | 22 | 2 | 4 | 32 |
-| 90d | 2026-08-31 | 2 | 18 | 22 | 3 | 4 | 36 |
-| last180d | 2026-06-02 | 2 | 28 | 23 | 11 | 8 | 50 |
-| 360d | 2025-12-04 | 2 | 50 | 27 | 18 | 17 | 84 |
-| last720d | 2024-12-09 | 5 | 118 | 33 | 52 | 44 | 319 |
+| 30d | 2026-10-31 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 2 | 14 | 23 | 2 | 4 | 7 |
+| 90d | 2026-09-01 | 2 | 18 | 23 | 3 | 4 | 35 |
+| last180d | 2026-06-03 | 2 | 28 | 24 | 11 | 8 | 50 |
+| 360d | 2025-12-05 | 2 | 50 | 28 | 18 | 17 | 81 |
+| last720d | 2024-12-10 | 5 | 118 | 34 | 52 | 44 | 319 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for direnv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:22:16Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:56:11Z._
