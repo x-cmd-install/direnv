@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,569 · **Forks**: 893 · **Open issues**: 816 · **Contributors**: 279
+- **Stars**: 15,572 · **Forks**: 894 · **Open issues**: 816 · **Contributors**: 279
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 53 · **Closed issues**: 512 · **Open issues**: 304 · **Commits**: 1486
+- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 56 · **Closed issues**: 512 · **Open issues**: 304 · **Commits**: 1486
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 13 | 1 | 1 | 0 |
-| last60d | 2026-10-03 | 2 | 14 | 27 | 3 | 5 | 7 |
-| 90d | 2026-09-03 | 2 | 17 | 27 | 4 | 5 | 35 |
-| last180d | 2026-06-05 | 2 | 28 | 28 | 12 | 9 | 50 |
-| 360d | 2025-12-07 | 2 | 50 | 32 | 18 | 18 | 81 |
-| last720d | 2024-12-12 | 5 | 118 | 38 | 53 | 45 | 319 |
+| 30d | 2026-11-03 | 0 | 0 | 16 | 1 | 1 | 0 |
+| last60d | 2026-10-04 | 2 | 14 | 30 | 3 | 5 | 7 |
+| 90d | 2026-09-04 | 2 | 17 | 30 | 4 | 5 | 35 |
+| last180d | 2026-06-06 | 2 | 28 | 31 | 12 | 9 | 50 |
+| 360d | 2025-12-08 | 2 | 50 | 35 | 18 | 18 | 81 |
+| last720d | 2024-12-13 | 5 | 118 | 41 | 53 | 45 | 319 |
 
 ## Release assets
 
@@ -106,7 +106,7 @@ Reported by **108** distros on [repology.org](https://repology.org/project/diren
 | Ubuntu 26.04 LTS | `2.37.1` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `2.32.1` | ⚠️ outdated |
 | Arch | `2.38.2` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `2.38.2` | ✅ latest |
 | Fedora rawhide | `2.37.1` | ⚠️ outdated |
 | Nix unstable | `2.38.2` | ✅ latest |
 | Void | `2.37.1` | ⚠️ outdated |
@@ -122,4 +122,4 @@ Install metadata for direnv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:54:51Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:30:37Z._
