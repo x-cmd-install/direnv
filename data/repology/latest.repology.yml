@@ -1,29 +1,62 @@
 - repo: homebrew
   srcname: direnv
   visiblename: direnv
+  version: 2.38.2
+  origversion: null
+  status: newest
+  summary: Load/unload environment variables based on $PWD
+- repo: homebrew
+  srcname: direnv
+  visiblename: direnv
   version: HEAD
   origversion: null
   status: rolling
   summary: Load/unload environment variables based on $PWD
-- repo: stalix_dev
-  srcname: bin/dir/env
-  binname: bin/dir/env
-  visiblename: bin/dir/env
-  version: 2.38.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: kali_rolling
-  subrepo: main
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
   srcname: direnv
   binnames:
     - direnv
   visiblename: direnv
   version: 2.37.1
   origversion: 2.37.1-1
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - universe/misc
+- repo: alpine_3_19
+  subrepo: community
+  srcname: direnv
+  binname: direnv-fish
+  visiblename: direnv-fish
+  version: 2.33.0
+  origversion: 2.33.0-r3
+  status: outdated
+  summary: configuration hooks for fish
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: arch
+  subrepo: extra
+  srcname: direnv
+  binname: direnv
+  visiblename: direnv
+  version: 2.38.2
+  origversion: 2.38.2-1
+  status: newest
+  summary: A shell extension that manages your environment
+  licenses:
+    - MIT
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.25.2
+  origversion: 2.25.2-2
   status: outdated
   maintainers:
     - punit@debian.org
@@ -94,19 +127,6 @@
     - kdaudt@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: direnv
-  binname: direnv-fish
-  visiblename: direnv-fish
-  version: 2.33.0
-  origversion: 2.33.0-r3
-  status: outdated
-  summary: configuration hooks for fish
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
 - repo: alpine_3_20
   subrepo: community
   srcname: direnv
@@ -276,34 +296,8 @@
     - kdaudt@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: direnv
-  binname: direnv-doc
-  visiblename: direnv-doc
-  version: 2.37.1
-  origversion: 2.37.1-r9
-  status: outdated
-  summary: Environment variable switcher for the shell (documentation)
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: direnv
-  binname: direnv-fish
-  visiblename: direnv-fish
-  version: 2.37.1
-  origversion: 2.37.1-r9
-  status: outdated
-  summary: configuration hooks for fish
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: debian_13
-  subrepo: trixie/main
+- repo: debian_12
+  subrepo: bookworm/main
   srcname: direnv
   binnames:
     - direnv
@@ -315,6 +309,32 @@
     - punit@debian.org
   categories:
     - misc
+- repo: alpine_3_24
+  subrepo: community
+  srcname: direnv
+  binname: direnv-doc
+  visiblename: direnv-doc
+  version: 2.37.1
+  origversion: 2.37.1-r9
+  status: outdated
+  summary: Environment variable switcher for the shell (documentation)
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: direnv
+  binname: direnv-fish
+  visiblename: direnv-fish
+  version: 2.37.1
+  origversion: 2.37.1-r9
+  status: outdated
+  summary: configuration hooks for fish
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: direnv
@@ -398,17 +418,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
-- repo: arch
-  subrepo: extra
-  srcname: direnv
-  binname: direnv
-  visiblename: direnv
-  version: 2.38.2
-  origversion: 2.38.2-1
-  status: newest
-  summary: A shell extension that manages your environment
-  licenses:
-    - MIT
 - repo: chimera
   subrepo: user
   srcname: direnv
@@ -449,21 +458,8 @@
   origversion: null
   status: newest
   summary: Shell augmentation through load and unload of environment variables depending on the current directory
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.25.2
-  origversion: 2.25.2-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
-- repo: debian_12
-  subrepo: bookworm/main
+- repo: debian_13
+  subrepo: trixie/main
   srcname: direnv
   binnames:
     - direnv
@@ -720,13 +716,19 @@
   status: outdated
   categories:
     - app-shells
-- repo: homebrew
+- repo: kali_rolling
+  subrepo: main
   srcname: direnv
+  binnames:
+    - direnv
   visiblename: direnv
-  version: 2.38.2
-  origversion: null
-  status: newest
-  summary: Load/unload environment variables based on $PWD
+  version: 2.37.1
+  origversion: 2.37.1-1
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: app-shells/direnv
   visiblename: app-shells/direnv
@@ -768,6 +770,19 @@
     - MIT
   categories:
     - app-shells
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: direnv
+  binname: direnv
+  visiblename: direnv
+  version: 2.37.1
+  origversion: 2.37.1_2
+  status: outdated
+  summary: Environment switcher for the shell
+  maintainers:
+    - pangolin@vivaldi.net
+  licenses:
+    - MIT
 - repo: liguros_develop
   srcname: app-shells/direnv
   visiblename: app-shells/direnv
@@ -782,17 +797,6 @@
     - BSD
   categories:
     - app-shells
-- repo: stalix
-  srcname: bin/dir/env
-  binname: bin/dir/env
-  visiblename: bin/dir/env
-  version: 2.38.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: liguros_develop
   srcname: app-shells/direnv
   visiblename: app-shells/direnv
@@ -923,6 +927,17 @@
     - zimbatm@zimbatm.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: direnv
+  visiblename: direnv
+  version: 2.38.2
+  origversion: null
+  status: newest
+  summary: Shell extension that manages your environment
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: direnv
   visiblename: direnv
@@ -932,6 +947,15 @@
   summary: Shell extension that manages your environment
   maintainers:
     - zimbatm@zimbatm.com
+  licenses:
+    - MIT
+- repo: scoop
+  subrepo: main
+  binname: direnv
+  visiblename: direnv
+  version: 2.38.2
+  origversion: null
+  status: newest
   licenses:
     - MIT
 - repo: openbsd
@@ -999,17 +1023,6 @@
   summary: A shell extension that manages your environment
   maintainers:
     - dev@rodrigotavar.es
-- repo: parabola
-  subrepo: extra
-  srcname: direnv
-  binname: direnv
-  visiblename: direnv
-  version: 2.38.2
-  origversion: 2.38.2-1
-  status: newest
-  summary: A shell extension that manages your environment
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: direnv
@@ -1156,15 +1169,6 @@
     - punit@debian.org
   categories:
     - misc
-- repo: scoop
-  subrepo: main
-  binname: direnv
-  visiblename: direnv
-  version: 2.38.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: spack
   srcname: direnv
   visiblename: direnv
@@ -1187,6 +1191,28 @@
     - alecbcs@spack
   licenses:
     - MIT
+- repo: stalix
+  srcname: bin/dir/env
+  binname: bin/dir/env
+  visiblename: bin/dir/env
+  version: 2.38.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/dir/env
+  binname: bin/dir/env
+  visiblename: bin/dir/env
+  version: 2.38.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: termux
   srcname: direnv
   binname: direnv
@@ -1327,29 +1353,3 @@
     - punit@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.37.1
-  origversion: 2.37.1-1
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - universe/misc
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: direnv
-  binname: direnv
-  visiblename: direnv
-  version: 2.37.1
-  origversion: 2.37.1_2
-  status: outdated
-  summary: Environment switcher for the shell
-  maintainers:
-    - pangolin@vivaldi.net
-  licenses:
-    - MIT
