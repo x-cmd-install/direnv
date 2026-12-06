@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,571 · **Forks**: 894 · **Open issues**: 816 · **Contributors**: 279
+- **Stars**: 15,571 · **Forks**: 895 · **Open issues**: 820 · **Contributors**: 279
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 58 · **Closed issues**: 512 · **Open issues**: 304 · **Commits**: 1486
+- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 60 · **Closed issues**: 512 · **Open issues**: 308 · **Commits**: 1486
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 17 | 1 | 1 | 0 |
-| last60d | 2026-10-06 | 2 | 4 | 32 | 3 | 5 | 7 |
-| 90d | 2026-09-06 | 2 | 17 | 32 | 4 | 5 | 35 |
-| last180d | 2026-06-08 | 2 | 28 | 33 | 12 | 9 | 50 |
-| 360d | 2025-12-10 | 2 | 49 | 37 | 18 | 18 | 81 |
-| last720d | 2024-12-15 | 5 | 118 | 42 | 53 | 45 | 319 |
+| 30d | 2026-11-06 | 0 | 0 | 19 | 1 | 5 | 0 |
+| last60d | 2026-10-07 | 1 | 3 | 34 | 2 | 9 | 7 |
+| 90d | 2026-09-07 | 2 | 17 | 34 | 3 | 9 | 35 |
+| last180d | 2026-06-09 | 2 | 28 | 35 | 12 | 13 | 50 |
+| 360d | 2025-12-11 | 2 | 49 | 39 | 18 | 22 | 81 |
+| last720d | 2024-12-16 | 5 | 117 | 44 | 53 | 49 | 319 |
 
 ## Release assets
 
@@ -96,7 +96,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **108** distros on [repology.org](https://repology.org/project/direnv). **18** are ✅ on the latest upstream release, **82** are ⚠️ on an older version.
+Reported by **111** distros on [repology.org](https://repology.org/project/direnv). **21** are ✅ on the latest upstream release, **82** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -122,4 +122,4 @@ Install metadata for direnv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:50:22Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:35:51Z._
