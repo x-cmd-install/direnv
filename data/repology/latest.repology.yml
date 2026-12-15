@@ -1,11 +1,37 @@
-- repo: parrot
-  subrepo: parrot/main
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: direnv
   binnames:
     - direnv
   visiblename: direnv
   version: 2.32.1
   origversion: 2.32.1-2
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - utils
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.25.2
+  origversion: 2.25.2-2
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.37.1
+  origversion: 2.37.1-1
   status: outdated
   maintainers:
     - punit@debian.org
@@ -37,19 +63,6 @@
     - kdaudt@alpinelinux.org
   licenses:
     - MIT
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.32.1
-  origversion: 2.32.1-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
 - repo: alpine_3_18
   subrepo: community
   srcname: direnv
@@ -295,6 +308,17 @@
   summary: configuration hooks for fish
   maintainers:
     - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: direnv
+  binname: direnv-man
+  visiblename: direnv-man
+  version: 2.37.1
+  origversion: 2.37.1-r10
+  status: outdated
+  summary: Environment variables loader (manual pages)
   licenses:
     - MIT
 - repo: alpine_3_25
@@ -323,19 +347,6 @@
     - kdaudt@alpinelinux.org
   licenses:
     - MIT
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.32.1
-  origversion: 2.32.1-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
 - repo: alpine_3_25
   subrepo: community
   srcname: direnv
@@ -465,17 +476,19 @@
   summary: Environment variables loader (documentation)
   licenses:
     - MIT
-- repo: chimera
-  subrepo: user
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: direnv
-  binname: direnv-man
-  visiblename: direnv-man
-  version: 2.37.1
-  origversion: 2.37.1-r10
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.32.1
+  origversion: 2.32.1-2
   status: outdated
-  summary: Environment variables loader (manual pages)
-  licenses:
-    - MIT
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
 - repo: chocolatey
   binname: direnv
   visiblename: direnv
@@ -496,6 +509,32 @@
     - punit@debian.org
   categories:
     - misc
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.32.1
+  origversion: 2.32.1-2
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.32.1
+  origversion: 2.32.1-2
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: direnv
@@ -511,32 +550,6 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.37.1
-  origversion: 2.37.1-1
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.25.2
-  origversion: 2.25.2-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
   srcname: direnv
   binnames:
     - direnv
@@ -640,6 +653,32 @@
     - BSD-3-Clause AND MIT
   categories:
     - Unspecified
+- repo: raspbian_stable
+  subrepo: main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.32.1
+  origversion: 2.32.1-2
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.37.1
+  origversion: 2.37.1-1
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
 - repo: fedora_45
   subrepo: release
   srcname: direnv
@@ -782,6 +821,19 @@
     - BSD
   categories:
     - app-shells
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.37.1
+  origversion: 2.37.1-1
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - universe/misc
 - repo: liguros_stable
   srcname: app-shells/direnv
   visiblename: app-shells/direnv
@@ -823,19 +875,6 @@
     - BSD
   categories:
     - app-shells
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.37.1
-  origversion: 2.37.1-1
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - universe/misc
 - repo: liguros_develop
   srcname: app-shells/direnv
   visiblename: app-shells/direnv
@@ -1067,6 +1106,19 @@
   categories:
     - misc
 - repo: parrot
+  subrepo: parrot/main
+  srcname: direnv
+  binnames:
+    - direnv
+  visiblename: direnv
+  version: 2.32.1
+  origversion: 2.32.1-2
+  status: outdated
+  maintainers:
+    - punit@debian.org
+  categories:
+    - misc
+- repo: parrot
   subrepo: parrot-updates/main
   srcname: direnv
   binnames:
@@ -1096,7 +1148,7 @@
   binname: direnv
   visiblename: sysutils/direnv
   version: 2.37.1
-  origversion: 2.37.1nb18
+  origversion: 2.37.1nb19
   status: outdated
   summary: Environment switcher for the shell
   maintainers:
@@ -1108,7 +1160,7 @@
   binname: direnv
   visiblename: sysutils/direnv
   version: 2.38.2
-  origversion: 2.38.2nb3
+  origversion: 2.38.2nb4
   status: newest
   summary: Environment switcher for the shell
   maintainers:
@@ -1134,58 +1186,6 @@
     - punit@debian.org
   categories:
     - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.32.1
-  origversion: 2.32.1-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.32.1
-  origversion: 2.32.1-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.32.1
-  origversion: 2.32.1-2
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: direnv
-  binnames:
-    - direnv
-  visiblename: direnv
-  version: 2.37.1
-  origversion: 2.37.1-1
-  status: outdated
-  maintainers:
-    - punit@debian.org
-  categories:
-    - misc
 - repo: scoop
   subrepo: main
   binname: direnv
@@ -1193,19 +1193,6 @@
   version: 2.38.2
   origversion: null
   status: newest
-  licenses:
-    - MIT
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: direnv
-  binname: direnv
-  visiblename: direnv
-  version: 2.37.1
-  origversion: 2.37.1_2
-  status: outdated
-  summary: Environment switcher for the shell
-  maintainers:
-    - pangolin@vivaldi.net
   licenses:
     - MIT
 - repo: spack
@@ -1379,8 +1366,8 @@
     - punit@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
   srcname: direnv
   binnames:
     - direnv
@@ -1392,3 +1379,16 @@
     - punit@debian.org
   categories:
     - universe/misc
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: direnv
+  binname: direnv
+  visiblename: direnv
+  version: 2.37.1
+  origversion: 2.37.1_2
+  status: outdated
+  summary: Environment switcher for the shell
+  maintainers:
+    - pangolin@vivaldi.net
+  licenses:
+    - MIT
