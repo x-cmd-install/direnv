@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,598 · **Forks**: 904 · **Open issues**: 824 · **Contributors**: 279
+- **Stars**: 15,602 · **Forks**: 906 · **Open issues**: 824 · **Contributors**: 279
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 73 · **Closed issues**: 512 · **Open issues**: 312 · **Commits**: 1486
+- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 76 · **Closed issues**: 512 · **Open issues**: 312 · **Commits**: 1486
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 31 | 1 | 9 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 40 | 1 | 11 | 0 |
-| 90d | 2026-09-17 | 2 | 15 | 48 | 3 | 13 | 33 |
-| last180d | 2026-06-19 | 2 | 27 | 49 | 12 | 17 | 47 |
-| 360d | 2025-12-21 | 2 | 49 | 53 | 18 | 26 | 79 |
-| last720d | 2024-12-26 | 5 | 116 | 58 | 52 | 53 | 316 |
+| 30d | 2026-11-17 | 0 | 0 | 34 | 1 | 9 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 43 | 1 | 11 | 0 |
+| 90d | 2026-09-18 | 2 | 15 | 51 | 3 | 13 | 33 |
+| last180d | 2026-06-20 | 2 | 26 | 52 | 12 | 17 | 47 |
+| 360d | 2025-12-22 | 2 | 48 | 56 | 18 | 26 | 79 |
+| last720d | 2024-12-27 | 5 | 116 | 61 | 52 | 53 | 316 |
 
 ## Release assets
 
@@ -94,6 +94,25 @@ Lowest-scoring checks:
 | [direnv.windows-amd64.exe](https://github.com/direnv/direnv/releases/download/v2.38.2/direnv.windows-amd64.exe) | 8.4 MiB | `native/win/x64` |
 | [direnv.windows-arm64.exe](https://github.com/direnv/direnv/releases/download/v2.38.2/direnv.windows-arm64.exe) | 7.7 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **111** distros on [repology.org](https://repology.org/project/direnv). **21** are ✅ on the latest upstream release, **82** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.37.1` | ⚠️ outdated |
+| Debian 14 | `2.37.1` | ⚠️ outdated |
+| Debian 13 | `2.32.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.37.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.32.1` | ⚠️ outdated |
+| Arch | `2.38.2` | ✅ latest |
+| Homebrew | `2.38.2` | ✅ latest |
+| Fedora rawhide | `2.37.1` | ⚠️ outdated |
+| Nix unstable | `2.38.2` | ✅ latest |
+| Void | `2.37.1` | ⚠️ outdated |
+| Alpine edge | `2.38.2` | ✅ latest |
+| openSUSE Tumbleweed | `2.37.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for direnv lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `direnv` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +122,4 @@ Install metadata for direnv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T10:57:01Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:30:20Z._
