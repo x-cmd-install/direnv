@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,650 · **Forks**: 911 · **Open issues**: 826 · **Contributors**: 279
+- **Stars**: 15,665 · **Forks**: 912 · **Open issues**: 826 · **Contributors**: 279
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 82 · **Closed issues**: 512 · **Open issues**: 314 · **Commits**: 1486
+- **Releases**: 66 · **Merged PRs**: 579 · **Open PRs**: 83 · **Closed issues**: 512 · **Open issues**: 314 · **Commits**: 1486
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 38 | 1 | 11 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 46 | 1 | 11 | 0 |
-| 90d | 2026-09-24 | 2 | 14 | 57 | 3 | 15 | 32 |
-| last180d | 2026-06-26 | 2 | 25 | 58 | 11 | 19 | 44 |
-| 360d | 2025-12-28 | 2 | 47 | 62 | 18 | 27 | 78 |
-| last720d | 2025-01-02 | 5 | 116 | 67 | 52 | 54 | 316 |
+| 30d | 2026-11-24 | 0 | 0 | 39 | 1 | 11 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 47 | 1 | 11 | 0 |
+| 90d | 2026-09-25 | 2 | 14 | 58 | 3 | 15 | 32 |
+| last180d | 2026-06-27 | 2 | 25 | 59 | 11 | 19 | 44 |
+| 360d | 2025-12-29 | 2 | 47 | 63 | 18 | 27 | 78 |
+| last720d | 2025-01-03 | 5 | 116 | 68 | 52 | 54 | 316 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for direnv lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:38:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:43:37Z._
